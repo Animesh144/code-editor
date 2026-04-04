@@ -1,0 +1,51 @@
+.modal-container{
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(153, 153, 153, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .modal-body{
+        background-color: white;
+        padding: 50px;
+        box-shadow: 4px 4px 10px grey;
+        border-radius: 10px;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        .item{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            input, select{
+                border: none;
+                background-color: #E7F0FE;
+                border-radius: 5px;
+                padding: 10px;
+            }
+            button{
+                border:none;
+                padding: 10px;
+                border-radius: 5px;
+                background-color: dodgerblue;
+                cursor: pointer;
+                color: black;
+            }
+            button:hover {
+                background-color: rgb(117, 117, 208);
+            }
+        }
+        .close{
+            position: absolute;
+            padding-left: 10px;
+            top: 20px;
+            right: 20px;
+            cursor: pointer;
+            font-size: 24px;
+        }
+    }
+}
